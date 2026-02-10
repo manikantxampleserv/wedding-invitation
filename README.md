@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Royal Indian Wedding Invitation - Manasi & Nirbhay
+
+A mobile-first, cinematic digital wedding invitation built with Next.js 14, TypeScript, Tailwind CSS, and Framer Motion.
+
+## Features
+
+- 📱 **Mobile-First Design**: Optimized for 9:16 vertical layout (perfect for WhatsApp).
+- 🎨 **Royal Theme**: Elegant Gold & Maroon color scheme with floral decorations.
+- 🎵 **Background Music**: Instrumental shehnai with play/pause control.
+- ✨ **Animations**: Floating petals, smooth scroll reveals, and entrance animations.
+- 📍 **Venue Integration**: Google Maps deep link for easy navigation.
+- 📅 **Countdown**: Live timer to the wedding date (11 March 2026).
+- 🔗 **Sharing**: WhatsApp share and "Copy Link" buttons.
+- 🔍 **SEO Ready**: OpenGraph tags for beautiful link previews.
 
 ## Getting Started
 
-First, run the development server:
+1.  **Install Dependencies**:
+    ```bash
+    npm install
+    ```
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+2.  **Add Music**:
+    - Place your `shehnai.mp3` file in the `public/music/` directory.
+    - Ensure the file is named `shehnai.mp3` or update the path in `components/AudioPlayer.tsx`.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3.  **Run Locally**:
+    ```bash
+    npm run dev
+    ```
+    Open [http://localhost:3000](http://localhost:3000) to view.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `app/`: Next.js App Router pages and layout.
+- `components/`: Reusable UI components (Hero, Timeline, etc.).
+- `public/`: Static assets (images, music).
+- `tailwind.config.ts`: Theme configuration (colors, fonts).
 
-## Learn More
+## Deployment (Vercel)
 
-To learn more about Next.js, take a look at the following resources:
+1.  Push this repository to GitHub/GitLab.
+2.  Log in to [Vercel](https://vercel.com).
+3.  Click "Add New Project" and select your repository.
+4.  Keep default settings (Next.js preset).
+5.  Click **Deploy**.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Customization
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Bride/Groom Details**: Edit `components/HeroSection.tsx`.
+- **Dates**: Edit `components/Timeline.tsx` and `components/Countdown.tsx`.
+- **Venue**: Edit `components/Venue.tsx`.
+- **Colors**: Update CSS variables in `app/globals.css`.
