@@ -19,9 +19,9 @@ export const weddingData = {
   groom: {
     name: "Dr. Nirbhay Singh",
     title: "Son of",
-    parents: "Mrs. Sadhana Singh & Mr. Dhabasudev Singh Kanaujia",
+    parents: "Mrs. Sadhana Singh & Mr. Dhabasudev Singh Kanojia",
     grandparentsTitle: "Grandson of",
-    grandparents: "Late Mrs. Sonkali & Late Mr. Bachchan Lal Kanaujia",
+    grandparents: "Late Mrs. Sonkali & Late Mr. Bachchan Lal Kanojia",
     residence: "Sikandra, Agra (U.P.)",
   },
   timeline: {
@@ -30,7 +30,7 @@ export const weddingData = {
       {
         date: "10 March 2026",
         title: "Haldi, Mehndi & Mandap",
-        iconType: "sun", // 'sun' | 'heart' | 'music' | 'calendar'
+        iconType: "sun",
         color: "bg-yellow-500",
         description: "A day of colors, henna, and auspicious beginnings.",
       },
@@ -56,7 +56,7 @@ export const weddingData = {
   },
   footer: {
     message: "Your gracious presence will be our honor.",
-    signature: "Gangwar & Singh Family",
+    signature: "Gangwar & Kanojia Family",
   },
   share: {
     message:
