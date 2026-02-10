@@ -2,7 +2,8 @@ export const weddingData = {
   meta: {
     title: "Wedding Invitation - Manasi & Nirbhay",
     description: "Celebrate the wedding of Manasi Gangwar & Dr. Nirbhay Singh",
-    url: "https://manasi-nirbhay-wedding.vercel.app",
+    url: "https://manasi-nirbhay-wedding.vercel.app/",
+    ogImage: "/image.png",
   },
   intro: {
     text: "With divine blessings, we invite you to celebrate the wedding of",

@@ -20,6 +20,16 @@ export const metadata: Metadata = {
   openGraph: {
     title: weddingData.meta.title,
     description: weddingData.meta.description,
+    url: weddingData.meta.url,
+    siteName: "Manasi & Nirbhay Wedding",
+    images: [
+      {
+        url: weddingData.meta.ogImage,
+        width: 1200,
+        height: 630,
+        alt: "Wedding Invitation - Manasi & Nirbhay",
+      },
+    ],
     type: "website",
   },
 };
